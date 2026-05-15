@@ -1,0 +1,4 @@
+xobfs_test
+bin
+logs.*
+src
