@@ -45,7 +45,6 @@ When developing such protocols will be very useful tool for detecting collisions
 
 ./bin/xobfs_test > ./logs.txt
 
-# Basic entropy
 python ./entropy_test.py 
 python ./repeating_test.py
 ```
