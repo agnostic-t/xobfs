@@ -1,5 +1,5 @@
 #define STB_XOBFS_IMPL
-#include "stb_xobfs.h"
+#include "../stb_xobfs.h"
 
 void disp_hex(uint8_t *data, size_t len){
     for (size_t i = 0; i < len; i++)
