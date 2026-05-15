@@ -36,20 +36,24 @@ And de-obfuscation is basicly the same, just:
 - change `xobfs_obfs` to `xobfs_deobfs`
 - keep PSK the same
 
-### Test for repeating patterns
+### Test for repeating patterns and entropy
 
 When developing such protocols will be very useful tool for detecting collisions between results. Here quick example on how to do that:
 
 ```sh
 ./scripts/build # build the test
 
-./bin/xobfs_test > ./logs.txt && python ./entropy_test.py
+./bin/xobfs_test > ./logs.txt
+
+# Basic entropy
+python ./entropy_test.py 
+python ./repeating_test.py
 ```
 
-If script will show 0 substrings or about 5 substrings - that's good result, otherwise protocol is unsafe.
+If repeating_test script will show 0 substrings or about 5 substrings - that's good result, otherwise protocol is unsafe.
 
 > NOTICE!
-> Script can use about 14GB of RAM
+> `repeating_test` script can use about 14GB of RAM
 > *Decrease number of iterations* or *length of the message* to reduce RAM usage
 
 ## Docs

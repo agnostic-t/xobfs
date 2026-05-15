@@ -13,7 +13,7 @@ int main(){
         msg[i] = 'A' + rand() % 52;
     }
 
-    printf("msg: %s\n", msg);
+    // printf("msg: %s\n", msg);
     const char *psk = "dpadsswordMegaPWD!&#@*$";
 
     for (int i = 0; i < 30; i++){
